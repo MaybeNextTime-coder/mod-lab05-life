@@ -1,0 +1,6 @@
+C:\Users\dAnya\mod-lab05-life\Life\obj\Debug\net9.0\Life.csproj.AssemblyReference.cache
+C:\Users\dAnya\mod-lab05-life\Life\obj\Debug\net9.0\Life.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dAnya\mod-lab05-life\Life\obj\Debug\net9.0\Life.AssemblyInfoInputs.cache
+C:\Users\dAnya\mod-lab05-life\Life\obj\Debug\net9.0\Life.AssemblyInfo.cs
+C:\Users\dAnya\mod-lab05-life\Life\obj\Debug\net9.0\Life.csproj.CoreCompileInputs.cache
+C:\Users\dAnya\mod-lab05-life\Life\obj\Debug\net9.0\Life.sourcelink.json
